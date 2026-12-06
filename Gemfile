@@ -29,7 +29,9 @@ gem 'connection_pool'
 gem 'lograge'
 gem 'logstash-logger'
 gem 'jbuilder'
-gem 'image_processing'
+gem 'image_processing', '>= 2.0.3'
+gem 'mini_magick', require: false
+gem 'ruby-vips', require: false
 gem 'maxminddb'
 gem 'redcarpet'
 gem 'scrypt'
