@@ -19,7 +19,7 @@ jobs:
     - name: Setup ruby
       uses: ruby/setup-ruby@v1
       with:
-        ruby-version: "3.2"
+        ruby-version: "3.4"
 
     - name: Update package list
       run: |
@@ -39,7 +39,6 @@ jobs:
 
     - name: Install gems
       run: |
-        gem install bundler -v 2.3.27
         bundle config set --local path 'vendor/bundle'
         bundle install --jobs 4 --retry 3
 
