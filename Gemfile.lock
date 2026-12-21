@@ -86,14 +86,14 @@ GEM
       activesupport (>= 7.2, < 8.2)
       request_store (~> 1.0)
     aws-eventstream (1.4.1)
-    aws-partitions (1.1320.0)
-    aws-sdk-cloudwatchlogs (1.180.0)
-      aws-sdk-core (~> 3, >= 3.274.0)
+    aws-partitions (1.1324.0)
+    aws-sdk-cloudwatchlogs (1.183.0)
+      aws-sdk-core (~> 3, >= 3.277.0)
       aws-sigv4 (~> 1.5)
-    aws-sdk-codedeploy (1.119.0)
-      aws-sdk-core (~> 3, >= 3.274.0)
+    aws-sdk-codedeploy (1.121.0)
+      aws-sdk-core (~> 3, >= 3.277.0)
       aws-sigv4 (~> 1.5)
-    aws-sdk-core (3.275.0)
+    aws-sdk-core (3.277.0)
       aws-eventstream (~> 1, >= 1.4.1)
       aws-partitions (~> 1, >= 1.992.0)
       aws-sigv4 (~> 1.9)
@@ -102,18 +102,18 @@ GEM
       jmespath (~> 1, >= 1.6.1)
       logger
       rexml (~> 3.4, >= 3.4.2)
-    aws-sdk-kms (1.146.0)
-      aws-sdk-core (~> 3, >= 3.274.0)
+    aws-sdk-kms (1.148.0)
+      aws-sdk-core (~> 3, >= 3.277.0)
       aws-sigv4 (~> 1.5)
-    aws-sdk-s3 (1.247.0)
-      aws-sdk-core (~> 3, >= 3.274.0)
+    aws-sdk-s3 (1.249.0)
+      aws-sdk-core (~> 3, >= 3.277.0)
       aws-sdk-kms (~> 1)
       aws-sigv4 (~> 1.5)
-    aws-sdk-sesv2 (1.127.0)
-      aws-sdk-core (~> 3, >= 3.274.0)
+    aws-sdk-sesv2 (1.130.0)
+      aws-sdk-core (~> 3, >= 3.277.0)
       aws-sigv4 (~> 1.5)
-    aws-sdk-sqs (1.132.0)
-      aws-sdk-core (~> 3, >= 3.274.0)
+    aws-sdk-sqs (1.134.0)
+      aws-sdk-core (~> 3, >= 3.277.0)
       aws-sigv4 (~> 1.5)
     aws-sigv4 (1.12.1)
       aws-eventstream (~> 1, >= 1.0.2)
@@ -549,14 +549,14 @@ CHECKSUMS
   appsignal (5.0.8) sha256=cd328d850e1b199a0fac1b746856ea31bca7ef2cc3d51fe6aa61089c463ef75c
   authlogic (6.6.0) sha256=42525315fccbfcff40cbd62fd068ddee9d13516243e1a1c143f559fc314e85a4
   aws-eventstream (1.4.1) sha256=ceb6a99c61df4bb00344e54aed0351574beca24f87a0d1487d1d2ed80929ce96
-  aws-partitions (1.1320.0) sha256=dcb9ab51367b2a6147d0389f591bd274843a355264666c27328b62a1f2eaf0a5
-  aws-sdk-cloudwatchlogs (1.180.0) sha256=ebc677b178bad6384256b87927f8c63ceb0c9a4d484b8c256bf85325f82a4117
-  aws-sdk-codedeploy (1.119.0) sha256=46a9a031deaf5003c7da65e1857127146fd5c9c8b561d0fe726a106b028565bb
-  aws-sdk-core (3.275.0) sha256=bed4b48407a74887253b860d4878e6e51b3af577d4d57152b19a9115c8991314
-  aws-sdk-kms (1.146.0) sha256=3c99d0fc02244c4d5ca5c916b322f0ee1faa3f1bd52de4324b9431d87c68665e
-  aws-sdk-s3 (1.247.0) sha256=51c9b7825e81304ebdd2eb0f451fec9e86d368893126884e5f847e216fb0e3c4
-  aws-sdk-sesv2 (1.127.0) sha256=00c71c6c89ef34cbfa663b04580fa8402775367bee1fc7f953ae52f43edea8d5
-  aws-sdk-sqs (1.132.0) sha256=a16f4a11e04d9246a5b6c7856bc1cf88cca2eb55b80c82cd70f9cadd91516a5a
+  aws-partitions (1.1324.0) sha256=f229e14a3df07cab269872831b70ed3c0aa4a8c04e94f181dd2732197673e3a0
+  aws-sdk-cloudwatchlogs (1.183.0) sha256=f78c9d80d9eca42c4fbd3e3d31d14ee26d4c52d19be19a297dacaf5df523bd92
+  aws-sdk-codedeploy (1.121.0) sha256=e8cea08a427b853986e83440b17dc02094e6c5ba8cd9a07f9012206138f3e21e
+  aws-sdk-core (3.277.0) sha256=ca7416bdbf39c72360c18e44c316989a7c4b0655916e6cf661631417f0be42da
+  aws-sdk-kms (1.148.0) sha256=7cbce5a6735b2bf10b27b1aafae36eaedacff49b84269079fd1a6e6897006f35
+  aws-sdk-s3 (1.249.0) sha256=f63e6f97ca743f613490dc3dd64c7e6a37f04094d90e305a247032693e6059fc
+  aws-sdk-sesv2 (1.130.0) sha256=85a42bfdb3f92b5e35d33239e570e698759aed21a4e17f7b4b60387bb04cb7ff
+  aws-sdk-sqs (1.134.0) sha256=ea640c880d48a3639d8c89ba8037991130b0bc4c2403a77a486591ebd0ed0277
   aws-sigv4 (1.12.1) sha256=6973ff95cb0fd0dc58ba26e90e9510a2219525d07620c8babeb70ef831826c00
   base64 (0.3.0) sha256=27337aeabad6ffae05c265c450490628ef3ebd4b67be58257393227588f5a97b
   bcrypt (3.1.22) sha256=1f0072e88c2d705d94aff7f2c5cb02eb3f1ec4b8368671e19112527489f29032
