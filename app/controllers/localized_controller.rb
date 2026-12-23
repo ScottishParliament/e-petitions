@@ -1,7 +1,7 @@
 class LocalizedController < ApplicationController
   include FlashI18n
 
-  if ENV['TRANSLATION_ENABLED'].present?
+  if Site.translation_enabled?
     before_action do
       Language.reload_translations
     end
