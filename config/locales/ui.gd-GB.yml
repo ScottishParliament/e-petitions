@@ -1280,3 +1280,13 @@ gd-GB:
         <p>This statement was prepared on 4 March 2021.</p>
 
         <p>This website is tested on an ongoing basis via a combination of accessibility tools.</p>
+
+    login:
+      new:
+        heading: "Login to view the website"
+        username:
+          label: "Username"
+        password:
+          label: "Password"
+        submit_html: |-
+          <button type="submit" class="button forward" data-disable-with="Login">Login</button>

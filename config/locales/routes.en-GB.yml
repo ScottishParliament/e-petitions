@@ -30,6 +30,12 @@ en-GB:
     "/images/:signed_blob_id/:variation_key/*filename":
       en-GB: "/images/:signed_blob_id/:variation_key/*filename"
       gd-GB: "/iomhaighean/:signed_blob_id/:variation_key/*filename"
+    "/login":
+      en-GB: "/login"
+      gd-GB: "/log-a-steach"
+    "/logout":
+      en-GB: "/logout"
+      gd-GB: "/log-a-mach"
     "/manifest":
       en-GB: "/manifest"
       gd-GB: "/manifest"

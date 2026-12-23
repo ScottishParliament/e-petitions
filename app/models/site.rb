@@ -151,6 +151,10 @@ class Site < ActiveRecord::Base
       instance.protected?
     end
 
+    def login_digest
+      instance.login_digest
+    end
+
     def login_timeout
       instance.login_timeout
     end
@@ -527,7 +531,12 @@ class Site < ActiveRecord::Base
   end
 
   def authenticate(username, password)
-    self.username == username && self.password_digest == password
+    # Check both the username and password before returning so that
+    # the response time doesn't reveal whether the username is correct
+    username_matches = ActiveSupport::SecurityUtils.secure_compare(self.username.to_s, username.to_s)
+    password_matches = password_digest.present? && password_digest == password.to_s
+
+    username_matches && password_matches
   end
 
   def email_protocol
@@ -615,6 +624,10 @@ class Site < ActiveRecord::Base
     unless database_migrating?
       { protocol: moderate_protocol, host: moderate_host, port: moderate_port }
     end
+  end
+
+  def login_digest
+    Digest::SHA256.base64digest("#{username}:#{password_digest}")
   end
 
   def password_digest
