@@ -1,6 +1,7 @@
 require_relative "../lib/cloud_front_remote_ip"
 require_relative "../lib/quiet_logger"
 require_relative "../lib/reject_bad_requests"
+require_relative "../lib/strip_forwarded_host"
 
 require_relative "boot"
 
@@ -66,6 +67,10 @@ module ScotsPets
       "Site::ServiceUnavailable" => :service_unavailable,
       "BulkVerification::InvalidBulkRequest" => :bad_request
     )
+
+    # Remove headers that override the request host and remote ip so that a
+    # client can't spoof them. Nothing in front of the application sets them.
+    config.middleware.insert 0, StripForwardedHost
 
     # Replace ActionDispatch::RemoteIp with our custom middleware
     # to remove the CloudFront ip address from X-Forwarded-For
