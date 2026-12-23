@@ -1,21 +1,25 @@
-<div class="text-page">
-  <h1 class="page-title"><%= t(:"ui.login.new.heading") %></h1>
+<section aria-labelledby="page-heading">
+  <h1 id="page-heading"><%= t(:"ui.login.new.heading") %></h1>
 
   <%= form_for @login, url: login_url, authenticity_token: false do |form| %>
     <%= form_row for: [@login, :username] do %>
-      <%= form.label :username, t(:"ui.login.new.username.label"), class: "form-label" %>
+      <div class="field">
+        <%= form.text_field :username, maxlength: 255, autocomplete: "username", placeholder: " " %>
+        <%= form.label :username, t(:"ui.login.new.username.label") %>
+      </div>
       <%= error_messages_for_field @login, :username %>
-      <%= form.text_field :username, maxlength: 255, autocomplete: "username", class: "form-control" %>
     <% end %>
 
     <%= form_row for: [@login, :password] do %>
-      <%= form.label :password, t(:"ui.login.new.password.label"), class: "form-label" %>
+      <div class="field">
+        <%= form.password_field :password, maxlength: 255, autocomplete: "current-password", placeholder: " " %>
+        <%= form.label :password, t(:"ui.login.new.password.label") %>
+      </div>
       <%= error_messages_for_field @login, :password %>
-      <%= form.password_field :password, maxlength: 255, autocomplete: "current-password", class: "form-control" %>
     <% end %>
 
     <div>
       <%= t(:"ui.login.new.submit_html") %>
     </div>
   <% end %>
-</div>
+</section>

@@ -9,7 +9,7 @@ form {
   position: relative;
   border-radius: 2px;
 
-  label, input[type=text], select, textarea {
+  label, input[type=text], input[type=password], select, textarea {
     transition: all 0.2s;
   }
 
@@ -20,7 +20,7 @@ form {
     margin-top: -18px;
   }
 
-  input[type=text], textarea {
+  input[type=text], input[type=password], textarea {
     background-color: transparent;
     box-sizing: border-box;
     border: 1px solid $silver-10;
@@ -47,7 +47,8 @@ form {
   }
 
   textarea:placeholder-shown ~ label,
-  input[type=text]:placeholder-shown ~ label {
+  input[type=text]:placeholder-shown ~ label,
+  input[type=password]:placeholder-shown ~ label {
     max-width: 66.66%;
     white-space: nowrap;
     overflow: hidden;
@@ -62,7 +63,8 @@ form {
     opacity: 0;
   }
 
-  input[type=text]:focus::-webkit-input-placeholder {
+  input[type=text]:focus::-webkit-input-placeholder,
+  input[type=password]:focus::-webkit-input-placeholder {
     opacity: 1;
   }
 
@@ -70,20 +72,24 @@ form {
   textarea:not(:placeholder-shown) ~ label,
   textarea:focus ~ label,
   input[type=text]:not(:placeholder-shown) ~ label,
-  input[type=text]:focus ~ label {
+  input[type=text]:focus ~ label,
+  input[type=password]:not(:placeholder-shown) ~ label,
+  input[type=password]:focus ~ label {
     transform: translate(16px, 26px) scale(1);
     cursor: pointer;
   }
 
   select + label,
   textarea:not(:placeholder-shown) ~ label,
-  input[type=text]:not(:placeholder-shown) ~ label {
+  input[type=text]:not(:placeholder-shown) ~ label,
+  input[type=password]:not(:placeholder-shown) ~ label {
     color: $darker-grey;
   }
 
   select:focus + label,
   textarea:focus ~ label,
-  input[type=text]:focus ~ label {
+  input[type=text]:focus ~ label,
+  input[type=password]:focus ~ label {
     color: $purple;
   }
 
@@ -194,7 +200,7 @@ form {
       color: $error !important;
     }
 
-    input[type=text], select, textarea {
+    input[type=text], input[type=password], select, textarea {
       border: 1px solid $error;
 
       &:focus {
