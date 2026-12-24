@@ -63,6 +63,12 @@ services:
       MAX_PRIORITY: "5"
     command: [ "rake", "jobs:work" ]
 
+networks:
+  default:
+    ipam:
+      config:
+        - subnet: 10.212.0.0/16
+
 volumes:
   bundle:
   db:
