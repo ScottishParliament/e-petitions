@@ -1,8 +1,3 @@
 ---
 ignore:
   - GHSA-h4w6-wx8r-p68v
-  # simplecov: resultset filenames with `..` escape SimpleCov.root. Fixed in
-  # 1.3.3, which requires Ruby >= 3.3. We only report on our own test runs and
-  # never collate external resultsets, so this isn't exploitable. Remove this
-  # once we're on Ruby 3.3 and simplecov >= 1.3.3.
-  - GHSA-v34c-wjr3-v6v9
