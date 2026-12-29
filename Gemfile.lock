@@ -87,13 +87,13 @@ GEM
       request_store (~> 1.0)
     aws-eventstream (1.4.1)
     aws-partitions (1.1327.0)
-    aws-sdk-cloudwatchlogs (1.183.0)
-      aws-sdk-core (~> 3, >= 3.277.0)
+    aws-sdk-cloudwatchlogs (1.184.0)
+      aws-sdk-core (~> 3, >= 3.278.0)
       aws-sigv4 (~> 1.5)
-    aws-sdk-codedeploy (1.121.0)
-      aws-sdk-core (~> 3, >= 3.277.0)
+    aws-sdk-codedeploy (1.122.0)
+      aws-sdk-core (~> 3, >= 3.278.0)
       aws-sigv4 (~> 1.5)
-    aws-sdk-core (3.277.0)
+    aws-sdk-core (3.278.1)
       aws-eventstream (~> 1, >= 1.4.1)
       aws-partitions (~> 1, >= 1.992.0)
       aws-sigv4 (~> 1.9)
@@ -102,18 +102,18 @@ GEM
       jmespath (~> 1, >= 1.6.1)
       logger
       rexml (~> 3.4, >= 3.4.2)
-    aws-sdk-kms (1.148.0)
-      aws-sdk-core (~> 3, >= 3.277.0)
+    aws-sdk-kms (1.149.0)
+      aws-sdk-core (~> 3, >= 3.278.0)
       aws-sigv4 (~> 1.5)
-    aws-sdk-s3 (1.249.0)
-      aws-sdk-core (~> 3, >= 3.277.0)
+    aws-sdk-s3 (1.250.0)
+      aws-sdk-core (~> 3, >= 3.278.0)
       aws-sdk-kms (~> 1)
       aws-sigv4 (~> 1.5)
-    aws-sdk-sesv2 (1.130.0)
-      aws-sdk-core (~> 3, >= 3.277.0)
+    aws-sdk-sesv2 (1.131.0)
+      aws-sdk-core (~> 3, >= 3.278.0)
       aws-sigv4 (~> 1.5)
-    aws-sdk-sqs (1.134.0)
-      aws-sdk-core (~> 3, >= 3.277.0)
+    aws-sdk-sqs (1.135.0)
+      aws-sdk-core (~> 3, >= 3.278.0)
       aws-sigv4 (~> 1.5)
     aws-sigv4 (1.12.1)
       aws-eventstream (~> 1, >= 1.0.2)
@@ -378,7 +378,7 @@ GEM
       io-console (~> 0.9)
     request_store (1.7.0)
       rack (>= 1.4)
-    rexml (3.5.1)
+    rexml (3.5.3)
     rspec-core (3.13.7)
       rspec-support (~> 3.13.0)
     rspec-expectations (3.13.6)
@@ -547,13 +547,13 @@ CHECKSUMS
   authlogic (6.6.0) sha256=42525315fccbfcff40cbd62fd068ddee9d13516243e1a1c143f559fc314e85a4
   aws-eventstream (1.4.1) sha256=ceb6a99c61df4bb00344e54aed0351574beca24f87a0d1487d1d2ed80929ce96
   aws-partitions (1.1327.0) sha256=08760611a3a7a530e3206ce01d2caa2aac4fdeefa0c83363313dde10764d74f9
-  aws-sdk-cloudwatchlogs (1.183.0) sha256=f78c9d80d9eca42c4fbd3e3d31d14ee26d4c52d19be19a297dacaf5df523bd92
-  aws-sdk-codedeploy (1.121.0) sha256=e8cea08a427b853986e83440b17dc02094e6c5ba8cd9a07f9012206138f3e21e
-  aws-sdk-core (3.277.0) sha256=ca7416bdbf39c72360c18e44c316989a7c4b0655916e6cf661631417f0be42da
-  aws-sdk-kms (1.148.0) sha256=7cbce5a6735b2bf10b27b1aafae36eaedacff49b84269079fd1a6e6897006f35
-  aws-sdk-s3 (1.249.0) sha256=f63e6f97ca743f613490dc3dd64c7e6a37f04094d90e305a247032693e6059fc
-  aws-sdk-sesv2 (1.130.0) sha256=85a42bfdb3f92b5e35d33239e570e698759aed21a4e17f7b4b60387bb04cb7ff
-  aws-sdk-sqs (1.134.0) sha256=ea640c880d48a3639d8c89ba8037991130b0bc4c2403a77a486591ebd0ed0277
+  aws-sdk-cloudwatchlogs (1.184.0) sha256=db576666084ac004b571494d878f4df92f9a028a166f68414a6590b5c095ef81
+  aws-sdk-codedeploy (1.122.0) sha256=519482fefb731b6c4bcf60cfe054142e179ffab564f94bfb0580dde4fee2f69e
+  aws-sdk-core (3.278.1) sha256=d402c4cec887983b2ac00b05f315f32a3075ab1fa48635c3951bc81d782d7b8c
+  aws-sdk-kms (1.149.0) sha256=3e245e309b7403b19046f1546f425a24d83ae1f94928e9e49df6d6569fa04661
+  aws-sdk-s3 (1.250.0) sha256=013492ff30cf160f759cfeb271d377c9db464fcb04112b9b289efc85dd71abdf
+  aws-sdk-sesv2 (1.131.0) sha256=049280a65dc57faf57270ad295e64c9dc7427f69802336e6afdb4e33bff607b1
+  aws-sdk-sqs (1.135.0) sha256=66dc2a56bba4a127c4b4764b5e344039110b9be910d9f4341772e65246b0d46f
   aws-sigv4 (1.12.1) sha256=6973ff95cb0fd0dc58ba26e90e9510a2219525d07620c8babeb70ef831826c00
   base64 (0.3.0) sha256=27337aeabad6ffae05c265c450490628ef3ebd4b67be58257393227588f5a97b
   bcrypt (3.1.22) sha256=1f0072e88c2d705d94aff7f2c5cb02eb3f1ec4b8368671e19112527489f29032
@@ -669,7 +669,7 @@ CHECKSUMS
   regexp_parser (2.13.4) sha256=1d0547814f57e6f00946957bd0ca201bc42f42cfb08eee89df60998aedcd8a3b
   reline (0.8.0) sha256=20788797551cb692dfb7a6b7e2b7e4de8560f31ba96c13582b359c5851f59837
   request_store (1.7.0) sha256=e1b75d5346a315f452242a68c937ef8e48b215b9453a77a6c0acdca2934c88cb
-  rexml (3.5.1) sha256=4403168ff667e7506ed1f325a5ac4da95ba674fd340c578635337ef84571c4fc
+  rexml (3.5.3) sha256=ba00c7031849b0b8a9f5d950da713c806fef2aee7e74e8f44f1320d9b261d510
   rspec-core (3.13.7) sha256=c64ff16d9788119805cbc6a3f4b6d87cc22417c2d25976a3330de136896b5469
   rspec-expectations (3.13.6) sha256=bf538ca6d367ff5b0d85a87fdb5c0c6038f2cd1308a0eeba07476caa02d22f35
   rspec-mocks (3.13.9) sha256=ea5c7ff3054a6098ca6039aacef80aec69d5a8a3ef80be8fc88337359b672a30
