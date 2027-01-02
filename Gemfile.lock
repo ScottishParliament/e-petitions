@@ -487,7 +487,6 @@ DEPENDENCIES
   brakeman
   bundler-audit
   capybara
-  connection_pool
   csv
   cucumber-rails
   database_cleaner

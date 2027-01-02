@@ -26,7 +26,6 @@ gem 'faker', require: false
 gem 'slack-notifier'
 gem 'jquery-rails'
 gem 'delayed-web'
-gem 'connection_pool'
 gem 'lograge'
 gem 'logstash-logger'
 gem 'jbuilder'
